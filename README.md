@@ -82,6 +82,10 @@ Professional support and web hosting for RAGflow + Moodle are available from **R
 
 ## Changelog ##
 
+### 0.7.2 ###
+
+* **Privacy.** The data source subplugins now declare that they store no personal data.
+
 ### 0.7.1 ###
 
 * **Maintenance release.** Internal test-documentation housekeeping (test-suite version marker aligned with the plugin version). No functional or API change.

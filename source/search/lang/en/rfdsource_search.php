@@ -25,3 +25,4 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['pluginname'] = 'RAGflow Search';
+$string['privacy:metadata'] = 'This dashboard source does not store any personal data. Usage data is stored by the RAGflow Dashboard (local_ragflowdashboard).';

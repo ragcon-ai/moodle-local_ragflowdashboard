@@ -1,6 +1,6 @@
 # Tests – local_ragflowdashboard
 
-**Plugin version:** `2026090200` (release `0.7.1`) — update this line whenever the tests or the plugin
+**Plugin version:** `2026113001` (release `0.7.2`) — update this line whenever the tests or the plugin
 version change.
 
 PHPUnit tests for this plugin. They run automatically in the bundled **moodle-plugin-ci** GitHub Actions
@@ -68,6 +68,12 @@ as defined in each class). Keep it in sync when tests are added, reordered or ch
 | 1 | `test_all` | `all()` lists the six tabs in display order, Status first. |
 | 2 | `test_normalise` | a valid key passes through; anything else coerces to Status. |
 | 3 | `test_is_filterable` | only the per-feature analytics tabs (Usage, Tokens, Errors) keep the view/period filters. |
+
+### `privacy/provider_test.php` — Privacy API (`\local_ragflowdashboard\privacy\provider`)
+
+| # | Test | Verifies |
+|---|---|---|
+| 1 | `test_compliant` | the dashboard and its three source subplugins are Privacy-API compliant. |
 
 ### `task/purge_logs_test.php` — retention/purge task (`\local_ragflowdashboard\task\purge_logs`)
 

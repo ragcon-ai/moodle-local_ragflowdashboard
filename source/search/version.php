@@ -25,7 +25,7 @@
 defined('MOODLE_INTERNAL') || die();
 
 $plugin->component = 'rfdsource_search';
-$plugin->version   = 2026081910;
+$plugin->version   = 2026113000;
 $plugin->requires  = 2025041400; // Moodle 5.0 (minimum; supports 5.0-5.2).
 $plugin->maturity  = MATURITY_ALPHA;
 $plugin->release   = '0.1.0';
