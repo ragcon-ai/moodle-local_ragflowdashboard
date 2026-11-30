@@ -66,7 +66,7 @@ class source extends \local_ragflowdashboard\source\base {
         $rs = $DB->get_recordset('block_instances', ['blockname' => 'ragflowsearch'], 'id');
         foreach ($rs as $bi) {
             $conf = $bi->configdata !== ''
-                ? @unserialize(base64_decode($bi->configdata), ['allowed_classes' => ['stdClass']]) : null;
+                ? @unserialize_object(base64_decode($bi->configdata)) : null;
             $datasets = is_object($conf) ? array_values(array_filter(array_map('strval', (array) ($conf->datasets ?? [])))) : [];
             $kblinks = [];
             if (empty($datasets)) {

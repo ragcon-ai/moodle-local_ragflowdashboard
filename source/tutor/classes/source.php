@@ -57,7 +57,7 @@ class source extends \local_ragflowdashboard\source\base {
         $rs = $DB->get_recordset('block_instances', ['blockname' => 'ragflowtutor'], 'id');
         foreach ($rs as $bi) {
             $conf = $bi->configdata !== ''
-                ? @unserialize(base64_decode($bi->configdata), ['allowed_classes' => ['stdClass']]) : null;
+                ? @unserialize_object(base64_decode($bi->configdata)) : null;
             $chatid = is_object($conf) ? trim((string) ($conf->chatid ?? '')) : '';
             $kbid = is_object($conf) ? trim((string) ($conf->kbid ?? '')) : '';
             [$astate, $detail] = $st::assistant_state($ctx, $chatid);

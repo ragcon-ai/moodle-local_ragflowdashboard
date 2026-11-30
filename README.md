@@ -82,6 +82,11 @@ Professional support and web hosting for RAGflow + Moodle are available from **R
 
 ## Changelog ##
 
+### 0.7.3 ###
+
+* **Maintenance.** Moodle coding style: block settings are read with the core function for this purpose. No
+  functional or API change.
+
 ### 0.7.2 ###
 
 * **Privacy.** The data source subplugins now declare that they store no personal data.
